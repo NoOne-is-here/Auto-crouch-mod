@@ -82,3 +82,106 @@ The compiled mod JAR will be in `build/libs/` (for example, `edgecrouch-1.0.0.ja
 If you have Gradle installed globally, just run:
 ```bash
 gradle build
+
+
+See `SETUP_GRADLE.md` for detailed setup instructions.
+
+## 📁 Project Structure
+
+```
+edgecrouch/
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/example/edgecrouch/
+│       │       └── EdgeCrouchMod.java      # Main mod logic
+│       └── resources/
+│           ├── fabric.mod.json             # Mod metadata
+│           └── assets/edgecrouch/
+│               └── lang/
+│                   └── en_us.json          # Keybinding translations
+├── build.gradle                            # Build configuration
+├── gradle.properties                       # Version properties
+└── settings.gradle                         # Gradle settings
+```
+
+## 🎲 Technical Details
+
+### Edge Detection Algorithm
+
+The mod uses several techniques to detect edges:
+
+1. **Position Checking**: Continuously monitors player position relative to blocks
+2. **Direction Awareness**: Checks edges in the direction you're moving (or all directions if standing still)
+3. **Height Validation**: Ensures there's actually a drop-off (not just a minor step)
+4. **Special Block Handling**: Properly handles slabs, stairs, and other non-full blocks
+
+### Client-Side Only
+
+This is a **client-side mod**, meaning:
+- ✅ Works in singleplayer
+- ✅ Works on multiplayer servers (no server-side installation needed)
+- ✅ Doesn't give unfair advantages (just prevents accidental falls)
+- ✅ Can be used on vanilla servers
+
+## 🔄 Compatibility
+
+### Works With:
+- ✅ **Sodium** (performance mod) - Fully compatible!
+- ✅ **Lithium** (optimization)
+- ✅ **Iris** (shaders)
+- ✅ **ModMenu**
+- ✅ Most client-side mods
+
+### Version Info:
+- Minecraft: **1.21.1** (stable, well-supported version)
+- Fabric Loader: **0.16.5**
+- Fabric API: **0.105.0+1.21.1**
+
+## ⚠️ Known Limitations
+
+- May occasionally activate on stairs if you're right at the edge
+- Won't prevent falls if you're sprinting and jump off an edge
+- Requires Fabric API (not a standalone mod)
+
+## 🐛 Troubleshooting
+
+**Mod doesn't load:**
+- Make sure you have Fabric Loader installed
+- Verify Fabric API is in your mods folder
+- Check you're using Minecraft 1.21.1
+
+**Keybind doesn't work:**
+- Check if another mod is using Left Alt
+- Rebind the key in Controls settings
+
+**Auto-crouch is too sensitive/not sensitive enough:**
+- Modify the `checkDistance` value in the code and rebuild
+
+## 📝 License
+
+This mod is provided as-is under the MIT License. Feel free to modify and distribute!
+
+## 🤝 Contributing
+
+Found a bug or want to add a feature? Feel free to:
+- Report issues
+- Submit pull requests
+- Fork and modify for your own use
+
+## 💡 Tips
+
+- The mod is **enabled by default** when you load the game
+- Great for building tall structures in survival mode
+- Useful for exploring caves with lots of ledges
+- Helps prevent accidental deaths while AFK on high platforms
+
+## 📚 Resources
+
+- [Fabric Wiki](https://fabricmc.net/wiki/)
+- [Fabric API Documentation](https://fabricmc.net/wiki/documentation:start)
+- [Minecraft Wiki](https://minecraft.wiki/)
+
+---
+
+**Enjoy safer building and exploring!** 🏗️

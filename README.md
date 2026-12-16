@@ -133,11 +133,6 @@ This is a **client-side mod**, meaning:
 - ✅ **ModMenu**
 - ✅ Most client-side mods
 
-### Version Info:
-- Minecraft: **1.21.1** (stable, well-supported version)
-- Fabric Loader: **0.16.5**
-- Fabric API: **0.105.0+1.21.1**
-
 ## ⚠️ Known Limitations
 
 - May occasionally activate on stairs if you're right at the edge
@@ -149,7 +144,6 @@ This is a **client-side mod**, meaning:
 **Mod doesn't load:**
 - Make sure you have Fabric Loader installed
 - Verify Fabric API is in your mods folder
-- Check you're using Minecraft 1.21.1
 
 **Keybind doesn't work:**
 - Check if another mod is using Left Alt

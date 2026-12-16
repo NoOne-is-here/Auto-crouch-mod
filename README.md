@@ -2,7 +2,7 @@
 
 A client-side Fabric mod that automatically makes your player crouch when approaching the edge of a block. Perfect for preventing accidental falls while building or exploring!
 
-> **Supported Versions:** Built for **Minecraft 1.21.1**, **26.3**, and **26.4**. If you have separate JARs per Minecraft version, install the JAR matching your game version.
+> **Supported Versions:** Built for **Minecraft 1.21.1**, **26.1** **26.3**, and **26.4**. If you have separate JARs per Minecraft version, install the JAR matching your game version.
 
 ## 🎮 Features
 
